@@ -1,0 +1,25 @@
+# St. George Dumpsters
+
+> Roll-off dumpster rental coordination for St. George, Washington, Hurricane, Santa Clara and Ivins in Washington County, Utah. 10, 20, 30 and 40 yard roll-off containers for home cleanouts, remodels, roofing tear-offs and construction debris. Typical local range $295–$425 (Local Price Index, checked December 2026). Call {{PHONE_DISPLAY}}.
+
+St. George Dumpsters coordinates delivery, pickup and disposal with an independent local hauling provider. Every quote is a flat rate that includes delivery, pickup, a stated rental period and a stated weight allowance, confirmed before booking. The service is a coordination service operated by MS ECOM LLC, not a hauling company.
+
+## Key pages
+
+- [Home](https://stgeorgedumpsters.com/): dumpster rental overview for St. George and Washington County, UT
+- [Services](https://stgeorgedumpsters.com/services.html): residential, construction, roofing and cleanout rental
+- [Dumpster sizes](https://stgeorgedumpsters.com/dumpster-sizes.html): 10, 20, 30 and 40 yard roll-offs, dimensions and what fits
+- [Pricing](https://stgeorgedumpsters.com/pricing.html): Local Price Index — typical ranges by size, checked December 2026
+- [Permits & Rules](https://stgeorgedumpsters.com/permits.html): Permit & Rules Matrix by city, plus Washington County Landfill disposal rules
+- [How it works](https://stgeorgedumpsters.com/how-it-works.html): ordering, delivery, pickup and provider checks
+- [About](https://stgeorgedumpsters.com/about.html): coordination model and MS ECOM LLC
+- [FAQ](https://stgeorgedumpsters.com/faq.html): rental periods, weight limits, prohibited items, permits
+- [Contact](https://stgeorgedumpsters.com/contact.html): request a quote or call {{PHONE_DISPLAY}}
+
+## Service areas
+
+- [St. George, UT](https://stgeorgedumpsters.com/service-areas/st-george.html)
+- [Washington, UT](https://stgeorgedumpsters.com/service-areas/washington.html)
+- [Hurricane, UT](https://stgeorgedumpsters.com/service-areas/hurricane.html)
+- [Santa Clara, UT](https://stgeorgedumpsters.com/service-areas/santa-clara.html)
+- [Ivins, UT](https://stgeorgedumpsters.com/service-areas/ivins.html)

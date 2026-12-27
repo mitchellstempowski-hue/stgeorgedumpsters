@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="St. George Dumpsters — roll-off dumpster rental in St. George and Washington County, Utah">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#431407"/><stop offset="1" stop-color="#9a3412"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+    <path d="M70 452 L150 330 L250 452"/><path d="M210 452 L300 300 L400 452"/><path d="M356 452 L398 344 L742 344 L776 452"/>
+    <path d="M420 344 L438 452 M505 344 L516 452 M590 344 L594 452 M675 344 L668 452"/><path d="M384 330 L756 330"/><path d="M48 486 L1152 486"/>
+    <circle cx="920" cy="140" r="42"/>
+  </g>
+  <g fill="#ea580c"><circle cx="428" cy="468" r="17"/><circle cx="706" cy="468" r="17"/></g>
+  <text x="80" y="150" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="800" fill="#ffffff">St. George <tspan fill="#fdba74">Dumpsters</tspan></text>
+  <text x="84" y="216" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#fdeeda">Roll-Off Dumpster Rental — Washington County, UT</text>
+  <text x="84" y="566" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#ffffff">10–40 Yard Dumpsters · Typical $295–$425</text>
+</svg>
