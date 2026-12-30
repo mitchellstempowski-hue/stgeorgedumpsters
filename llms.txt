@@ -23,3 +23,7 @@ St. George Dumpsters coordinates delivery, pickup and disposal with an independe
 - [Hurricane, UT](https://stgeorgedumpsters.com/service-areas/hurricane.html)
 - [Santa Clara, UT](https://stgeorgedumpsters.com/service-areas/santa-clara.html)
 - [Ivins, UT](https://stgeorgedumpsters.com/service-areas/ivins.html)
+
+## Full content
+
+- [Full site content (llms-full.txt)](https://stgeorgedumpsters.com/llms-full.txt): the complete text of every page on this site, for AI crawlers and search engines.
