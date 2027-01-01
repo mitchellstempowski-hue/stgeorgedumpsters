@@ -146,10 +146,10 @@
 <header class="site"><div class="wrap hd">
 <a class="logo" href="index.html">St. George <span>Dumpsters</span></a>
 <nav class="main" aria-label="Main"><a href="services.html">Services</a><a href="dumpster-sizes.html">Sizes</a><a href="pricing.html">Pricing</a><a href="permits.html">Permits</a><a href="how-it-works.html">How It Works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
-<a class="btn hd-call" href="tel:+19182689648">Call (918) 268-9648</a>
+<a class="hd-call" href="tel:+19182689648">Call or text (918) 268-9648</a>
 </div></header>
 <section class="hero"><div class="wrap"><h1>Dumpster Rental Prices in St. George, UT</h1><p class="lede">A standard roll-off rental in Washington County typically costs $295–$425, flat: delivery, pickup, a rental period and a stated weight allowance included. This page is the Local Price Index for the market — the ranges, the method behind them, and what moves a quote up or down.</p>
-<div class="cta-row"><a class="btn" href="tel:+19182689648">Call (918) 268-9648</a><a class="btn ghost" href="contact.html">Get a quote online</a></div>
+<div class="cta-row"><a class="btn" href="#quote">Get My Free Quote</a><span class="cta-alt">Prefer to talk? Call or <a href="sms:+19182689648">text</a> <a href="tel:+19182689648">(918) 268-9648</a></span></div>
 <p class="hero-note">10, 20, 30 &amp; 40 yard roll-offs · Typical local range $295–$425 · St. George · Washington · Hurricane · Santa Clara · Ivins</p></div></section>
 <main><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Pricing</li></ol></nav>
 <h2>What does a dumpster cost in St. George? — Local Price Index</h2>
@@ -173,7 +173,7 @@
 <tr><td>Whole-home estate cleanout, Santa Clara</td><td>20 yard</td><td>$345–$395</td></tr>
 </tbody></table>
 <h2>How do you avoid extra charges?</h2>
-<p>Describe the material honestly, keep loads level with the rim, stay inside the weight allowance, and keep prohibited items out. Those four habits account for nearly every avoidable charge in this market. Questions about a specific load? Call <a href="tel:+19182689648">(918) 268-9648</a> before you load it. See also <a href="dumpster-sizes.html">sizes</a> and the <a href="faq.html">FAQ</a>.</p>
+<p>Describe the material honestly, keep loads level with the rim, stay inside the weight allowance, and keep prohibited items out. Those four habits account for nearly every avoidable charge in this market. Questions about a specific load? Call or text <a href="tel:+19182689648">(918) 268-9648</a> before you load it. See also <a href="dumpster-sizes.html">sizes</a> and the <a href="faq.html">FAQ</a>.</p>
 </div>
 <h2>How to read a St. George dumpster quote</h2>
 <p>Quotes in this market are only comparable when they list the same five things. Before you book with anyone, ask for: <strong>(1)</strong> the base rate and exactly which size it covers; <strong>(2)</strong> the included weight in tons — not "generous," a number; <strong>(3)</strong> the included rental days and the per-day charge after them; <strong>(4)</strong> whether delivery and pickup are inside the base rate or added on; and <strong>(5)</strong> the overage rate per ton and the fees for prohibited items like tires, paint, and appliances with refrigerant. A quote that is $40 lower but carries one less included ton and a per-day charge from day four is usually the more expensive rental by pickup day. Every quote we coordinate states all five up front, in the same order, so you can lay it next to any competitor's and compare line for line.</p>
@@ -209,8 +209,8 @@ set('landing_page',location.href);set('page_url',location.href);set('referrer',d
 <div><p class="foot-h">Services</p><a href="services/residential-dumpster-rental.html">Residential Dumpster Rental</a><a href="services/construction-dumpster-rental.html">Construction Dumpster Rental</a><a href="services/roofing-dumpster-rental.html">Roofing Dumpster Rental</a><a href="services/cleanout-dumpster-rental.html">Cleanout Dumpster Rental</a><a href="services.html">All services</a></div>
 <div><p class="foot-h">Service areas</p><a href="service-areas/st-george.html">St. George, UT</a><a href="service-areas/washington.html">Washington, UT</a><a href="service-areas/hurricane.html">Hurricane, UT</a><a href="service-areas/santa-clara.html">Santa Clara, UT</a><a href="service-areas/ivins.html">Ivins, UT</a><a href="service-areas.html">All service areas</a></div>
 <div><p class="foot-h">Company</p><a href="about.html">About / How We Work</a><a href="pricing.html">Pricing</a><a href="permits.html">Permits &amp; Rules</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refunds.html">Refunds</a></div>
-</div><div class="wrap foot-base"><p>© 2026 St. George Dumpsters · MS ECOM LLC · Call <a href="tel:+19182689648">(918) 268-9648</a></p></div></footer>
-<div class="sticky-call"><a class="btn" href="tel:+19182689648">Call (918) 268-9648</a><a class="btn ghost-light" href="contact.html">Get a quote</a></div>
+</div><div class="wrap foot-base"><p>© 2026 St. George Dumpsters · MS ECOM LLC · Call or text <a href="tel:+19182689648">(918) 268-9648</a></p></div></footer>
+<div class="sticky-quote" role="region" aria-label="Get a quote"><p class="sq-text">Get a free, exact quote — response within 24 hours</p><a class="btn sq-btn" href="#quote">Get My Free Quote</a><span class="sq-call">Call or <a href="sms:+19182689648">text</a> <a href="tel:+19182689648">(918) 268-9648</a></span><button type="button" class="sq-x" aria-label="Dismiss">&times;</button></div>
 <script>
 (function(){
 var forms=document.querySelectorAll('form[action*="formspree.io"]');
@@ -234,6 +234,9 @@ forms.forEach(function(f){
  });
 });
 })();
+</script>
+<script>
+(function(){var b=document.querySelector('.sticky-quote');if(!b)return;try{if(sessionStorage.getItem('sqDismissed')==='1'){b.style.display='none';document.body.classList.add('sq-off');}}catch(e){}var x=b.querySelector('.sq-x');if(x){x.addEventListener('click',function(){b.style.display='none';document.body.classList.add('sq-off');try{sessionStorage.setItem('sqDismissed','1');}catch(e){}});}})();
 </script>
 </body>
 </html>

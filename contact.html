@@ -104,16 +104,16 @@
 <header class="site"><div class="wrap hd">
 <a class="logo" href="index.html">St. George <span>Dumpsters</span></a>
 <nav class="main" aria-label="Main"><a href="services.html">Services</a><a href="dumpster-sizes.html">Sizes</a><a href="pricing.html">Pricing</a><a href="permits.html">Permits</a><a href="how-it-works.html">How It Works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
-<a class="btn hd-call" href="tel:+19182689648">Call (918) 268-9648</a>
+<a class="hd-call" href="tel:+19182689648">Call or text (918) 268-9648</a>
 </div></header>
 <section class="hero"><div class="wrap"><h1>Contact St. George Dumpsters</h1><p class="lede">The fastest route is a call to (918) 268-9648. The form below takes under 30 seconds for Step 1 — size, ZIP and mobile phone — and Step 2 adds the address, date and material details that make the quote hold.</p>
-<div class="cta-row"><a class="btn" href="tel:+19182689648">Call (918) 268-9648</a><a class="btn ghost" href="contact.html">Get a quote online</a></div>
+<div class="cta-row"><a class="btn" href="#quote">Get My Free Quote</a><span class="cta-alt">Prefer to talk? Call or <a href="sms:+19182689648">text</a> <a href="tel:+19182689648">(918) 268-9648</a></span></div>
 <p class="hero-note">10, 20, 30 &amp; 40 yard roll-offs · Typical local range $295–$425 · St. George · Washington · Hurricane · Santa Clara · Ivins</p></div></section>
 <main><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Contact</li></ol></nav>
 <h2>What happens after you reach out?</h2>
 <p>Your request goes to one assigned local provider for your town — not to a call list. Expect a callback to confirm the material, placement and delivery window, then a flat written quote covering delivery, pickup, the rental period and the weight allowance. Nothing is booked, and nothing is charged, until you accept that quote.</p>
 <h2>Prefer to talk it through?</h2>
-<p>Call <a href="tel:+19182689648">(918) 268-9648</a> if your load is unusual — tile roofing, concrete, a sloped Ivins lot, a gated Desert Color or Kayenta entry, or a street placement that needs the city's permission first. Five minutes on the phone before delivery prevents the two classic problems in this market: an overweight box and a box the truck cannot legally set or haul.</p>
+<p>Call or text <a href="tel:+19182689648">(918) 268-9648</a> if your load is unusual — tile roofing, concrete, a sloped Ivins lot, a gated Desert Color or Kayenta entry, or a street placement that needs the city's permission first. Five minutes on the phone before delivery prevents the two classic problems in this market: an overweight box and a box the truck cannot legally set or haul.</p>
 <h2>Service area reminder</h2>
 <p>Core area: St. George, Washington, Hurricane, Santa Clara and Ivins. Leeds-fringe addresses are quoted individually. Town-by-town detail is on the <a href="service-areas.html">service areas hub</a>.</p>
 </div></main><section class="quote" id="quote"><div class="wrap">
@@ -148,8 +148,8 @@ set('landing_page',location.href);set('page_url',location.href);set('referrer',d
 <div><p class="foot-h">Services</p><a href="services/residential-dumpster-rental.html">Residential Dumpster Rental</a><a href="services/construction-dumpster-rental.html">Construction Dumpster Rental</a><a href="services/roofing-dumpster-rental.html">Roofing Dumpster Rental</a><a href="services/cleanout-dumpster-rental.html">Cleanout Dumpster Rental</a><a href="services.html">All services</a></div>
 <div><p class="foot-h">Service areas</p><a href="service-areas/st-george.html">St. George, UT</a><a href="service-areas/washington.html">Washington, UT</a><a href="service-areas/hurricane.html">Hurricane, UT</a><a href="service-areas/santa-clara.html">Santa Clara, UT</a><a href="service-areas/ivins.html">Ivins, UT</a><a href="service-areas.html">All service areas</a></div>
 <div><p class="foot-h">Company</p><a href="about.html">About / How We Work</a><a href="pricing.html">Pricing</a><a href="permits.html">Permits &amp; Rules</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refunds.html">Refunds</a></div>
-</div><div class="wrap foot-base"><p>© 2026 St. George Dumpsters · MS ECOM LLC · Call <a href="tel:+19182689648">(918) 268-9648</a></p></div></footer>
-<div class="sticky-call"><a class="btn" href="tel:+19182689648">Call (918) 268-9648</a><a class="btn ghost-light" href="contact.html">Get a quote</a></div>
+</div><div class="wrap foot-base"><p>© 2026 St. George Dumpsters · MS ECOM LLC · Call or text <a href="tel:+19182689648">(918) 268-9648</a></p></div></footer>
+<div class="sticky-quote" role="region" aria-label="Get a quote"><p class="sq-text">Get a free, exact quote — response within 24 hours</p><a class="btn sq-btn" href="#quote">Get My Free Quote</a><span class="sq-call">Call or <a href="sms:+19182689648">text</a> <a href="tel:+19182689648">(918) 268-9648</a></span><button type="button" class="sq-x" aria-label="Dismiss">&times;</button></div>
 <script>
 (function(){
 var forms=document.querySelectorAll('form[action*="formspree.io"]');
@@ -173,6 +173,9 @@ forms.forEach(function(f){
  });
 });
 })();
+</script>
+<script>
+(function(){var b=document.querySelector('.sticky-quote');if(!b)return;try{if(sessionStorage.getItem('sqDismissed')==='1'){b.style.display='none';document.body.classList.add('sq-off');}}catch(e){}var x=b.querySelector('.sq-x');if(x){x.addEventListener('click',function(){b.style.display='none';document.body.classList.add('sq-off');try{sessionStorage.setItem('sqDismissed','1');}catch(e){}});}})();
 </script>
 </body>
 </html>
